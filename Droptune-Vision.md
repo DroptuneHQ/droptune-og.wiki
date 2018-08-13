@@ -2,7 +2,7 @@ Droptune is something I've personally wanted to see exist for as long as I've be
 
 In that vein, I _always_ want to know when those artists I love release new music, new music videos, news and whatever else they put out.
 
-Unfortunately, that's a difficult task. I consume content from artists across multiple platforms (Spotify, Apple Music, YouTube, etc). But none of those platform accurately and consistently surface new music. They use fancy algorithms and content editors to surface music they "think" you'll want, instead of just showing it all.
+Unfortunately, that's a difficult task. I consume content from artists across multiple platforms (Spotify, Apple Music, YouTube, etc). But none of those platform accurately and consistently surface new music. They use fancy algorithms and content editors to surface music they "think" you'll want, instead of just showing it all, ultimately meaning you miss out on a lot.
 
 On top of that, they don't surface the non-audio content (such as news articles and music videos).
 
