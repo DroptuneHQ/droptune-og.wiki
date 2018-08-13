@@ -1,1 +1,1 @@
-* [The Mission of Droptune](https://github.com/Shpigford/droptune/wiki/Mission)
+* [The Vision of Droptune](https://github.com/Shpigford/droptune/wiki/Mission)
