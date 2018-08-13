@@ -1,4 +1,3 @@
-# The Mission of Droptune
 Droptune is something I've personally wanted to see exist for as long as I've been listening to music (i.e. _forever_). I don't passively listen to music. I don't just fire up some radio station or random playlist and listen to whatever is on. I choose what music I listen to and follow artists I love.
 
 In that vein, I _always_ want to know when those artists I love release new music, new music videos, news and whatever else they put out.
